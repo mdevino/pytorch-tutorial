@@ -11,3 +11,8 @@ dependencies = [
 
 [[tool.uv.index]]
 url = "https://download.pytorch.org/whl/cu130"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.1.0",
+]
